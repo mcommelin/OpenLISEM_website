@@ -1,6 +1,6 @@
 ---
 title: Using with Python
-permalink: /docs/usingpython/
+permalink: /lisem/usingpython/
 redirect_from: /docs/index.html
 ---
 

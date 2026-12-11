@@ -1,6 +1,6 @@
 ---
 title: Segmentation
-permalink: /docs/segmentation/
+permalink: /lisem/segmentation/
 ---
 
 LISEM includes several segmentation algorithms such as mean-shift segmentation and watershed segmentation.

@@ -1,6 +1,6 @@
 ---
 title: Scripting
-permalink: /docs/usingscripting/
+permalink: /lisem/usingscripting/
 redirect_from: /docs/index.html
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Soils
-permalink: /docs/soils/
+permalink: /lisem/soils/
 ---
 
 A steady state soil depth model is available, that finds a balance between weathering, creep and movement according to a flux accumulation estimate.

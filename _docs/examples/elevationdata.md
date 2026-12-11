@@ -1,6 +1,6 @@
 ---
 title: Elevation data
-permalink: /docs/elevationdata/
+permalink: /lisem/elevationdata/
 ---
 
 Lisem can do various types of analysis with elevation data.

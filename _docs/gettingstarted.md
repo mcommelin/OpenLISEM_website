@@ -1,6 +1,6 @@
 ---
 title: Getting Started
-permalink: /docs/gettingstarted/
+permalink: /lisem/gettingstarted/
 redirect_from: /docs/index.html
 ---
 

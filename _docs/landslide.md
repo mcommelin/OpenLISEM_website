@@ -1,6 +1,6 @@
 ---
 title: Landslide and Debris Flow runout
-permalink: /docs/landslide/
+permalink: /lisem/landslide/
 redirect_from: /docs/index.html
 ---
 

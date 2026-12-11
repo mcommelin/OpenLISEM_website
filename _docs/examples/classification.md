@@ -1,6 +1,6 @@
 ---
 title: Classification
-permalink: /docs/classification/
+permalink: /lisem/classification/
 ---
 
 First we can download a sentinel-2 image, which features 12 bands as induvidual jp2 files.

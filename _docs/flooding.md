@@ -1,6 +1,6 @@
 ---
 title: Flooding
-permalink: /docs/flooding/
+permalink: /lisem/flooding/
 redirect_from: /docs/index.html
 ---
 ### Flooding within hydrology

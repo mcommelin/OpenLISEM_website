@@ -1,15 +1,15 @@
 # Site settings
-title: LISEM
-tagline: LISEM website, open-source spatial modelling software download and tutorials. Tool for analysis of floods, erosion, hydrology, natural hazards and geo-algorithms.
+title: OpenLISEM
+tagline: OpenLISEM website, the open-source physically-based model for hydrology, erosion and flooding. Documentation, downloads and publications.
 email: b.vandenbout@utwente.nl
 description: >
-  LISEM website, open-source spatial modelling software download and tutorials. Tool for analysis of floods, erosion, hydrology, natural hazards and geo-algorithms.
+  OpenLISEM website, the open-source physically-based model for hydrology, erosion and flooding. Documentation, downloads and publications.
 lang: en-US
 
 logo: https://lisemmodel.com/assets/img/LISEM.png
 baseurl: "" # the subpath of your site, e.g. /blog/
 url:  "" #"https://lisemmodel.com/" # the base hostname & protocol for your site
-git_address: https://github.com/mcommelin/OpenLISEM_website
+git_address: https://github.com/vjetten/openlisem
 #youtube_address: https://www.youtube.com/channel/UC98LY1gnu1GdOQ0X2GN0zxA
 #git_edit_address: https://github.com/bastianvandenbout/LISEM
 timezone: Europe/Paris
@@ -44,6 +44,7 @@ exclude:
   - lisem.rc
   - NSIS.template.in
   - pylisem_script/
+  - _docs/lisemclassic/
 timezone: Europe/Berlin
 defaults:
 - scope:
@@ -59,7 +60,7 @@ defaults:
   values:
     search: true
     layout: docs
-    sectionid: docs
+    sectionid: lisem
     seo:
       type: "WebPage"
       

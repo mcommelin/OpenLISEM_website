@@ -1,6 +1,6 @@
 ---
 title: GPU
-permalink: /docs/gpu/
+permalink: /lisem/gpu/
 ---
 
 The LISEM software can use a graphical processing unit (GPU).

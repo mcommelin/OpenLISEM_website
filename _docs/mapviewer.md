@@ -1,6 +1,6 @@
 ---
 title: Mapviewer
-permalink: /docs/mapviewer/
+permalink: /lisem/mapviewer/
 redirect_from: /docs/index.html
 ---
 

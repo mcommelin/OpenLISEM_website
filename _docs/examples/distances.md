@@ -1,6 +1,6 @@
 ---
 title: Distances
-permalink: /docs/distances/
+permalink: /lisem/distances/
 ---
 
 The Spread (Approximate distance transform) function provides a rapid and flexible means of estimating distances (either actual or abstract).

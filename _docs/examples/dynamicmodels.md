@@ -1,6 +1,6 @@
 ---
 title: Dynamic Models
-permalink: /docs/dynamicmodels/
+permalink: /lisem/dynamicmodels/
 ---
 
 With the functionality available in the scripting language, it is possible to write full, fast geo-spatial models.

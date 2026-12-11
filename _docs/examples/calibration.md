@@ -1,6 +1,6 @@
 ---
 title: Calibration
-permalink: /docs/calibration/
+permalink: /lisem/calibration/
 ---
 
 The LISEM software includes an automated calibration procedure based on gradient descent with Armijo-backtracking.

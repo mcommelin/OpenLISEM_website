@@ -1,6 +1,6 @@
 ---
 title: Lisem Classic
-permalink: /docs/lisemclassic/
+permalink: /lisem/lisemclassic/
 redirect_from: /docs/index.html
 ---
 
