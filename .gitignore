@@ -1,35 +1,11 @@
-# Prerequisites
-*.d
+# Jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Bundler (per-project gem install)
+.bundle/
+vendor/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-#cmake settings
-*.txt.user
+# Ruby
+*.gem

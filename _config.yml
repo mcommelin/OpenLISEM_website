@@ -8,10 +8,10 @@ lang: en-US
 
 logo: https://lisemmodel.com/assets/img/LISEM.png
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://lisemmodel.com/" # the base hostname & protocol for your site
-git_address: https://github.com/bastianvandenbout/LISEM
-youtube_address: https://www.youtube.com/channel/UC98LY1gnu1GdOQ0X2GN0zxA
-git_edit_address: https://github.com/bastianvandenbout/LISEM
+url:  "" #"https://lisemmodel.com/" # the base hostname & protocol for your site
+git_address: https://github.com/mcommelin/OpenLISEM_website
+#youtube_address: https://www.youtube.com/channel/UC98LY1gnu1GdOQ0X2GN0zxA
+#git_edit_address: https://github.com/bastianvandenbout/LISEM
 timezone: Europe/Paris
 
 # theme options from https://bootswatch.com/3/
