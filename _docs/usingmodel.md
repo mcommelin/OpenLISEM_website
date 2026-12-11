@@ -1,6 +1,6 @@
 ---
 title: Using the model
-permalink: /docs/usingmodel/
+permalink: /lisem/usingmodel/
 redirect_from: /docs/index.html
 ---
 

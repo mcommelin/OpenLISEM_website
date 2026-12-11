@@ -1,6 +1,6 @@
 ---
 title: Interpolation
-permalink: /docs/interpolation/
+permalink: /lisem/interpolation/
 ---
 
 Many types of interpolation are available within LISEM as simple functions.

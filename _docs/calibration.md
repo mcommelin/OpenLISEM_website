@@ -1,6 +1,6 @@
 ---
 title: LISEM Calibration
-permalink: /docs/lisemcalibration/
+permalink: /lisem/lisemcalibration/
 redirect_from: /docs/index.html
 ---
 

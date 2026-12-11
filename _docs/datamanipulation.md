@@ -1,6 +1,6 @@
 ---
 title: Data Manipulation
-permalink: /docs/datamanipulation/
+permalink: /lisem/datamanipulation/
 redirect_from: /docs/index.html
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Filters
-permalink: /docs/filters/
+permalink: /lisem/filters/
 ---
 
 The window-filters provide operations to a specified window. The WindowAverage function effectively blurs and smoothenes the data.

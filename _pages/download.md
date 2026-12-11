@@ -3,25 +3,31 @@ title: Downloads
 permalink: /docs/downloads/
 ---
 
-You can find below all the available packages as part of the LISEM software.
+Below you will find the available downloads for OpenLISEM, the open-source physically-based model for hydrology, erosion and flooding.
 
-PLEASE NOTE: LISEM classic and LISEM are different softwares. 
-Dont know which one you want? See the [documentation](/docs/home)!
+#### Latest OpenLISEM release
 
+The button below always points to the newest release of OpenLISEM on GitHub, including the Windows installer and portable executable.
 
+<p class="text-center">
+    <a class="btn btn-primary btn-lg" href="https://github.com/vjetten/openlisem/releases/latest" target="_blank" role="button">
+        <i class="fa fa-download" aria-hidden="true"></i> Download the latest OpenLISEM release
+    </a>
+</p>
 
-#### LISEM Classic
-LISEM Classis provides a focus on detailed modelling of hydrology, flow and erosion.
-See the [github page](https://github.com/vjetten/openlisem) and [classic downloads](https://github.com/vjetten/openlisem/releases/tag/openLisem) for more details.
+See the [releases page](https://github.com/vjetten/openlisem/releases) for the full list of assets and release notes.
+Documentation is available on the [docs](/docs/) page.
 
-Version 6.845
+#### OpenLISEM release archive
 
-| [Windows-64x Portable executable](https://github.com/vjetten/openlisem/releases/download/openLisem/lisem-v6.846-220321.zip) | ![LISEM](/assets/img/openLisem.png) |
+Older OpenLISEM releases and assets can be found in the [GitHub releases archive](https://github.com/vjetten/openlisem/releases), for example the [openLisem tag](https://github.com/vjetten/openlisem/releases/tag/openLisem) with the v6.846 portable executable:
 
+| [Windows-64x Portable executable (v6.846)](https://github.com/vjetten/openlisem/releases/download/openLisem/lisem-v6.846-220321.zip) | ![OpenLISEM](/assets/img/openLisem.png) |
 
-#### LISEM
-The new LISEM software, a geo-spatial modelling and analysis tool focusing on multi-hazards, is now public in alpha-relase. 
-WARNING: Contains various bugs!! 
+#### LISEM software
+
+The LISEM software (including the LISEM Hazard model) is a separate geo-spatial modelling tool developed by B. van den Bout.
+See the [github page](https://github.com/bastianvandenbout/LISEM) and the [LISEM docs](/lisem/) for more details.
 
 Version 0.2.3
 
@@ -47,13 +53,14 @@ Version 0.1.1
 | [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.1.1-win64.exe/download) | ![LISEM](/assets/img/logonav.png) |
 | [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.1.1-py3-none-any.whl/download) | ![LISEM](/assets/img/logonav.png) |
 
-#### OpenLISEM Hazard
-The OpenLISEM Hazard model does not receive active support. It has become pretty stable, and is available here:
+#### LISEM Hazard (legacy)
+
+The LISEM Hazard model does not receive active support. It has become pretty stable, and is available here:
 
 [Windows-64x Portable executable](https://sourceforge.net/projects/lisem/files/OpenLISEM%20Hazard%20%28public%20beta%29/)
 
-
-### Additional files
+<details>
+<summary>Additional files (machine learning models, example datasets)</summary>
 
 #### Machine learning models
 The following machine learning models have been made for the purpose of creating high-resolution elevation data from low-resolution source data.
@@ -72,7 +79,7 @@ The following models are currently not yet working within LISEM, but could be us
 
 [Dahal-ESRGAN-Dominica](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Neural%20Networks/esrgan_dm_dahal_model.onnx/download)
 
-#### Example dataset for the LISEM model
+#### Example datasets
 
 Below are the example datasets for the LISEM tutorials on the youtube channel:
 
@@ -81,11 +88,12 @@ Below are the example datasets for the LISEM tutorials on the youtube channel:
 [Test Lake](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/ExampleGeoData/lake.zip/download)
 
 The following links provide some more example datasets, featuring terrain elevation, geophysical parameters, land cover, soil types and precipitation data.
-These can be used to test the physically-based model. They were originally created for the old OpenLISEM Hazard software,
-but provide enough information to run LISEM or LISEM classic.
+These can be used to test the physically-based model.
 
 [Example datasets](https://sourceforge.net/projects/lisem/files/Example%20Datasets/)
 
-#### Additional files
+#### Old manual
 
 [Old OpenLISEM Hazard manual](https://sourceforge.net/projects/lisem/files/Documentation%20and%20Manual/documentation15.pdf/download)
+
+</details>

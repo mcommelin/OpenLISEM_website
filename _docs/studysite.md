@@ -1,6 +1,6 @@
 ---
 title: Study Site Preparation
-permalink: /docs/studysite/
+permalink: /lisem/studysite/
 redirect_from: /docs/index.html
 ---
 

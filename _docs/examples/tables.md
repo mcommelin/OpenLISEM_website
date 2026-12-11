@@ -1,6 +1,6 @@
 ---
 title: Web Data
-permalink: /docs/webdata/
+permalink: /lisem/webdata/
 ---
 
 You can download files within the LISEM script engine, convert them to an object or save them as a file, and open them in the map viewer.

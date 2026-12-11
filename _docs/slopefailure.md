@@ -1,6 +1,6 @@
 ---
 title: SlopeFailure
-permalink: /docs/slopefailure/
+permalink: /lisem/slopefailure/
 redirect_from: /docs/index.html
 ---
 ### Slope failure volumes with LISEM

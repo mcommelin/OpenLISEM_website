@@ -1,6 +1,6 @@
 ---
 title: Hydrology
-permalink: /docs/hydrology/
+permalink: /lisem/hydrology/
 redirect_from: /docs/index.html
 ---
 

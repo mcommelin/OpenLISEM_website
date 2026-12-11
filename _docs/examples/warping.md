@@ -1,6 +1,6 @@
 ---
 title: Warping
-permalink: /docs/warping/
+permalink: /lisem/warping/
 ---
 
 Warping raster can be done in various ways:
