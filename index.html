@@ -2,6 +2,23 @@
 layout: default
 ---
 
+<style>
+.test-banner {
+    background: #ff851b;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 16px;
+    margin-top: -37px; /* tuck under the fixed navbar, same offset the hero uses */
+}
+.header-container {
+    margin-top: 0; /* override the theme's -37px so the hero no longer covers the banner */
+}
+</style>
+<div class="test-banner">
+    <strong>This is a test version - currently under development (december 2026)</strong>
+</div>
+
 <div class="header-container jumbotron">
     <div class="container">
         <h1>OpenLISEM</h1>
