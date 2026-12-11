@@ -33,3 +33,7 @@
 
 #cmake settings
 *.txt.user
+
+#Folders not needed for the website
+vendor/*
+_site/
