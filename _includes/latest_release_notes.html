@@ -1,0 +1,21 @@
+{% if site.data.release_notes %}
+<section class="latest-release-notes">
+    <h3>Latest release notes: version {{ site.data.release_notes.version | escape }}</h3>
+    {% if site.data.release_notes.date %}
+    <p class="release-note-date">{{ site.data.release_notes.date | escape }}</p>
+    {% endif %}
+    <ul>
+        {% for note in site.data.release_notes.notes %}
+        <li>{{ note | escape }}</li>
+        {% endfor %}
+    </ul>
+    <p class="release-notes-source">
+        <a href="{{ site.data.release_notes.source_url | escape }}">Read README.txt on GitHub</a>
+    </p>
+</section>
+{% else %}
+<p class="release-notes-unavailable">
+    Latest release notes could not be loaded. See the
+    <a href="https://github.com/vjetten/openlisem/blob/main_C/README.txt">README.txt on GitHub</a>.
+</p>
+{% endif %}

@@ -27,6 +27,46 @@ Last updated: 2026-12-21.
   `_config.yml`).
 - [ ] Continue the main page redesign.
 
+## Documentation architecture — later stage (skip for now)
+
+- [ ] Apply the following OpenLISEM website and docs architecture in a later stage.
+
+Note for Vibe Code: OpenLISEM website + docs architecture
+
+Context: OpenLISEM website is being redesigned. Dev version:
+https://mcommelin.github.io/OpenLISEM_website/. Final hosting: lisemmodel.com.
+Documentation is on Read the Docs (MkDocs-based), currently embedded in an iframe
+on the old site; this will be dropped.
+
+Target architecture:
+
+- Main site at https://lisemmodel.com/ (redesigned site, currently on GitHub Pages dev).
+- Docs served directly (no iframe) at https://docs.lisemmodel.com/ via the Read the
+  Docs custom domain feature: RTD project → Settings → Domains → add
+  `docs.lisemmodel.com`, mark as Canonical.
+- Add the DNS records RTD shows (CNAME + validation record) for the docs subdomain
+  of lisemmodel.com.
+- RTD auto-provisions SSL via Cloudflare; old `openlisem.readthedocs.io` URLs will
+  redirect to the custom domain.
+
+Note: RTD cannot serve at a subpath (`lisemmodel.com/docs/`); subdomain is the only
+supported option (short of self-hosting the build output).
+
+Navigation (two-way, seamless):
+
+- Main site: add a "Documentation" tab in the nav linking to
+  https://docs.lisemmodel.com/.
+- Docs: make the top-left logo/header link back to https://lisemmodel.com/. If
+  Material for MkDocs: set `theme.logo`, add `custom_dir: overrides`, and override
+  `overrides/partials/logo.html` wrapping the logo image in
+  `<a href="https://lisemmodel.com/">`.
+- For other themes: override the equivalent logo/site-name template block.
+- Use absolute URLs so links work across all docs versions.
+- Brand the docs theme (colors, logo) to match the redesigned site.
+
+Do not: keep the iframe embed; RTD content was not designed for it (breaks URL
+state, search, versioning).
+
 ## Search — optional improvements
 
 - [ ] **Split search between OpenLISEM and the LISEM parts (later stage)**:

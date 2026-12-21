@@ -1,0 +1,68 @@
+{% assign compilation_path = site.data.downloads.compilation_path | relative_url %}
+{% assign compilation_page = site.data.downloads.compilation_page %}
+<div class="header-container jumbotron download-hero">
+    <div class="container">
+        <div class="download-hero-inner">
+            <div class="download-hero-title">
+                <h1>Download OpenLISEM</h1>
+                <p class="download-hero-subtitle">An open-source physically-based model for hydrology, erosion and flooding.</p>
+            </div>
+            <div class="download-panel">
+                <ul class="nav nav-tabs download-os-tabs" role="tablist" aria-label="Operating system">
+                    <li role="presentation" class="active">
+                        <a id="tab-windows" href="#download-windows" role="tab" data-toggle="tab" aria-controls="download-windows">
+                            <i class="fa fa-windows" aria-hidden="true"></i> Windows
+                        </a>
+                    </li>
+                    <li role="presentation">
+                        <a id="tab-linux" href="#download-linux" role="tab" data-toggle="tab" aria-controls="download-linux">
+                            <i class="fa fa-linux" aria-hidden="true"></i> Linux
+                        </a>
+                    </li>
+                    <li role="presentation">
+                        <a id="tab-macos" href="#download-macos" role="tab" data-toggle="tab" aria-controls="download-macos">
+                            <i class="fa fa-apple" aria-hidden="true"></i> macOS
+                        </a>
+                    </li>
+                </ul>
+                <div class="tab-content download-os-content">
+                    <div class="tab-pane active" id="download-windows" role="tabpanel" aria-labelledby="tab-windows">
+                        <div class="download-release">
+                            <h3>{{ site.data.downloads.ltr.title }} <small class="download-support-note"></small></h3>
+                            <p>{{ site.data.downloads.ltr.description }}</p>
+                            <p class="download-version">{{ site.data.downloads.ltr.version }}</p>
+                            <a class="btn btn-default btn-block" href="{{ site.data.downloads.ltr.url }}" role="button">
+                                <i class="fa fa-download" aria-hidden="true"></i> {{ site.data.downloads.ltr.button }}
+                            </a>
+                        </div>
+                        <div class="download-release">
+                            <h3>{{ site.data.downloads.newest_features.title }}</h3>
+                            <p>{{ site.data.downloads.newest_features.description }}</p>
+                            <p class="download-version">{{ site.data.downloads.newest_features.version }}</p>
+                            <a class="btn btn-primary btn-block" href="{{ site.data.downloads.newest_features.url }}" role="button">
+                                <i class="fa fa-download" aria-hidden="true"></i> {{ site.data.downloads.newest_features.button }}
+                            </a>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="download-linux" role="tabpanel" aria-labelledby="tab-linux">
+                        <h3>Linux</h3>
+                        <p>No prebuilt Linux package is currently offered. OpenLISEM can be compiled from source.</p>
+                        <a class="btn btn-default" href="{{ site.data.downloads.linux_compile_url }}" role="button">
+                            <i class="fa fa-book" aria-hidden="true"></i> Ubuntu compile guide
+                        </a>
+                    </div>
+                    <div class="tab-pane" id="download-macos" role="tabpanel" aria-labelledby="tab-macos">
+                        <h3>macOS</h3>
+                        <p>No prebuilt macOS package is currently available. You can try compiling OpenLISEM from source.</p>
+                        <a class="btn btn-default" href="{{ compilation_path }}#{{ compilation_page }}" role="button">
+                            <i class="fa fa-book" aria-hidden="true"></i> Compilation instructions
+                        </a>
+                    </div>
+                </div>
+                <p class="download-all-releases">
+                    <a href="https://github.com/vjetten/openlisem/releases">All releases and release notes</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

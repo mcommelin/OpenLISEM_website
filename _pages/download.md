@@ -1,28 +1,36 @@
 ---
 title: Downloads
-permalink: /docs/downloads/
+layout: download
+permalink: /downloads/
+sectionid: download
+redirect_from: /docs/downloads/
 ---
 
-Below you will find the available downloads for OpenLISEM, the open-source physically-based model for hydrology, erosion and flooding.
+### Key features of OpenLISEM version 7.5.2
 
-#### Latest OpenLISEM release
+- improved channel flow, different channels shapes
+- bug fixes
+- ...
 
-The button below always points to the newest release of OpenLISEM on GitHub, including the Windows installer and portable executable.
+{% include latest_release_notes.html %}
 
-<p class="text-center">
-    <a class="btn btn-primary btn-lg" href="https://github.com/vjetten/openlisem/releases/latest" target="_blank" role="button">
-        <i class="fa fa-download" aria-hidden="true"></i> Download the latest OpenLISEM release
-    </a>
-</p>
+#### Newely developed features
 
-See the [releases page](https://github.com/vjetten/openlisem/releases) for the full list of assets and release notes.
-Documentation is available on the [docs](/docs/) page.
+- pesticide transport (version 7.6. xxx)
+- snowmelt
+- ...
+
+#### Using OpenLISEM on Linux and macOS
+
+Currently we do not provide ready-to-install executables for Linux and macOS. These might be provided in the future. For Linux, compile instructions are available in the [Ubuntu compile guide](https://github.com/vjetten/openlisem/blob/main_C/ubuntu%20compile.txt). macOS is still unexplored territory.
+
+### Source code & additional software
+
+{% include source_software.html %}
 
 #### OpenLISEM release archive
 
-Older OpenLISEM releases and assets can be found in the [GitHub releases archive](https://github.com/vjetten/openlisem/releases), for example the [openLisem tag](https://github.com/vjetten/openlisem/releases/tag/openLisem) with the v6.846 portable executable:
-
-| [Windows-64x Portable executable (v6.846)](https://github.com/vjetten/openlisem/releases/download/openLisem/lisem-v6.846-220321.zip) | ![OpenLISEM](/assets/img/openLisem.png) |
+Older OpenLISEM releases can be found in the [GitHub releases archive](https://github.com/vjetten/openlisem/releases)
 
 
-For downloads of the LISEM / LISEM Hazard software, see the [LISEM downloads](/lisem/downloads/) page.
+_For downloads of the LISEM, see the [LISEM downloads]({{ "/lisem/downloads/" | relative_url }}) section._
