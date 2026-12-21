@@ -1,0 +1,48 @@
+name: Update OpenLISEM release notes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"
+  repository_dispatch:
+    types: [openlisem-release-notes]
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: openlisem-release-notes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+        with:
+          ruby-version: "3.3"
+      - name: Extract latest release notes
+        run: ruby scripts/extract_release_notes.rb
+      - name: Commit updated data
+        id: commit
+        run: |
+          if git diff --quiet -- _data/release_notes.yml; then
+            echo "Release notes are unchanged."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/release_notes.yml
+          git commit -m "Update latest OpenLISEM release notes"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Trigger Pages deployment
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run jekyll.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

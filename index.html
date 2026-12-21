@@ -44,6 +44,31 @@ layout: default
 .model-panel-lisem { border-color: #C00000; }
 .model-panel h3 { margin-top: 0; }
 .model-panel .panel-button { margin-top: auto; } /* keep the button at the panel bottom */
+.software-feature-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+.software-feature-list li {
+    min-height: 24px;
+    margin-bottom: 10px;
+    line-height: 24px;
+}
+.software-feature-list .fa {
+    width: 24px;
+    color: #02A9F4;
+    text-align: center;
+}
+.software-feature-list .fa-code-fork,
+.software-feature-list .fa-balance-scale { color: #000; }
+.software-feature-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 4px;
+    object-fit: contain;
+    vertical-align: middle;
+}
 .getting-started-links {
     list-style: none;
     padding-left: 0;
@@ -97,11 +122,17 @@ layout: default
         <div class="model-panels-row">
           <div class="model-panel-col">
             <div class="model-panel model-panel-openlisem">
-              <h3>Download OpenLISEM</h3>
-              <p>Windows installers and portable executables are available from the GitHub releases.</p>
+              <h3>OpenLISEM software</h3>
+              <ul class="software-feature-list">
+                <li><i class="fa fa-windows" aria-hidden="true"></i> Installer for Windows</li>
+                <li><i class="fa fa-code-fork" aria-hidden="true"></i> Free and open-source</li>
+                <li><i class="fa fa-balance-scale" aria-hidden="true"></i> GPL 3 License</li>
+                <li><img class="software-feature-icon" src="{{ "/assets/img/nutshell1.png" | relative_url }}" alt="" /> Nutshell PCRaster editor</li>
+                <li><img class="software-feature-icon" src="{{ "/assets/img/dbgenerator.png" | relative_url }}" alt="" /> DB generator</li>
+              </ul>
               <p class="panel-button text-center">
                 <a class="btn btn-primary btn-lg" href="{{ "/downloads/" | relative_url }}" role="button">
-                  <i class="fa fa-download" aria-hidden="true"></i> Download
+                  <i class="fa fa-download" aria-hidden="true"></i> Go to downloads
                 </a>
               </p>
             </div>
@@ -123,9 +154,9 @@ layout: default
     <div class="row">
         <div class="col-md-10">
               <p class="lead">
-			  In the past the original LImburg Soil Erosion Model has branched into two versions. 
-              This website mainly documents OpenLISEM. 
-              Below a comparison between the characteristics of both models:
+			  In the past the original Limburg Soil Erosion Model has branched into two versions: OpenLISEM and LISEM. 
+              This website mainly documents OpenLISEM, with a separate section for LISEM.
+              Below a comparison between both models is given:
 			  </p>
               <div class="model-panels-row">
                 <div class="model-panel-col">

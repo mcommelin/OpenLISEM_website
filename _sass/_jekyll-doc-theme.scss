@@ -127,6 +127,54 @@ html {
     line-height: 1.4;
   }
   .download-page-content { padding-top: 35px; }
+  .latest-release-notes {
+    margin: 25px 0 35px;
+    padding: 20px 25px;
+    border-left: 4px solid #02A9F4;
+    background: #f5f5f5;
+
+    h3 { margin-top: 0; }
+    li { margin-bottom: 8px; }
+  }
+  .release-note-date { color: #777; font-size: 14px; }
+  .release-notes-source { margin-bottom: 0; font-size: 14px; }
+  .release-notes-unavailable { font-size: 16px; }
+  .repository-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+  }
+  .repository-card-icon {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+  }
+  .repository-card-placeholder-icon {
+    flex: 0 0 32px;
+    width: 32px;
+    color: #02A9F4;
+    font-size: 28px;
+    text-align: center;
+  }
+  .repository-card-body {
+    flex: 1;
+    min-width: 0;
+
+    h4 { margin: 0 0 4px; font-size: 18px; }
+  }
+  .repository-card-link { font-size: 14px; }
+  .repository-card-placeholder {
+    background: #f5f5f5;
+
+    p { margin: 0; color: #777; font-size: 14px; }
+  }
+  .source-software-links { margin-bottom: 20px; }
   @media (max-width: 991px) {
     .download-hero-inner { gap: 25px; }
     .download-hero-title h1 { font-size: 40px; }
@@ -143,6 +191,7 @@ html {
     .download-os-tabs > li > a { padding: 10px 4px; font-size: 15px; }
     .download-os-tabs .fa { margin-right: 4px; font-size: 20px; }
     .download-os-content { min-height: 250px; }
+    .source-software-links { margin-top: 20px; }
   }
   .navbar-container {
     font-size: 16px;

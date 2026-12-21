@@ -28,7 +28,7 @@
                 <div class="tab-content download-os-content">
                     <div class="tab-pane active" id="download-windows" role="tabpanel" aria-labelledby="tab-windows">
                         <div class="download-release">
-                            <h3>{{ site.data.downloads.ltr.title }} <small class="download-support-note">including support software<sup>1</sup></small></h3>
+                            <h3>{{ site.data.downloads.ltr.title }} <small class="download-support-note"></small></h3>
                             <p>{{ site.data.downloads.ltr.description }}</p>
                             <p class="download-version">{{ site.data.downloads.ltr.version }}</p>
                             <a class="btn btn-default btn-block" href="{{ site.data.downloads.ltr.url }}" role="button">
@@ -47,8 +47,8 @@
                     <div class="tab-pane" id="download-linux" role="tabpanel" aria-labelledby="tab-linux">
                         <h3>Linux</h3>
                         <p>No prebuilt Linux package is currently offered. OpenLISEM can be compiled from source.</p>
-                        <a class="btn btn-default" href="{{ compilation_path }}#{{ compilation_page }}" role="button">
-                            <i class="fa fa-book" aria-hidden="true"></i> Compilation instructions
+                        <a class="btn btn-default" href="{{ site.data.downloads.linux_compile_url }}" role="button">
+                            <i class="fa fa-book" aria-hidden="true"></i> Ubuntu compile guide
                         </a>
                     </div>
                     <div class="tab-pane" id="download-macos" role="tabpanel" aria-labelledby="tab-macos">
