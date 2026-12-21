@@ -155,7 +155,7 @@ html {
     height: 32px;
     object-fit: contain;
   }
-  .repository-card-placeholder-icon {
+  .repository-card-font-icon {
     flex: 0 0 32px;
     width: 32px;
     color: #02A9F4;
@@ -169,11 +169,6 @@ html {
     h4 { margin: 0 0 4px; font-size: 18px; }
   }
   .repository-card-link { font-size: 14px; }
-  .repository-card-placeholder {
-    background: #f5f5f5;
-
-    p { margin: 0; color: #777; font-size: 14px; }
-  }
   .source-software-links { margin-bottom: 20px; }
   @media (max-width: 991px) {
     .download-hero-inner { gap: 25px; }

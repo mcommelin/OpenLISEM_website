@@ -33,4 +33,4 @@ Currently we do not provide ready-to-install executables for Linux and macOS. Th
 Older OpenLISEM releases can be found in the [GitHub releases archive](https://github.com/vjetten/openlisem/releases)
 
 
-_For downloads of the LISEM, see the [LISEM downloads]({{ "/lisem/downloads/" | relative_url }}) section._
+_For downloads of LISEM, see the [LISEM downloads]({{ "/lisem/downloads/" | relative_url }}) section._
