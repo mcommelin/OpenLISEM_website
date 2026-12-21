@@ -1,0 +1,14 @@
+compilation_path: "/docs/"
+compilation_page: "quick-start/setup-%26-installation/"
+ltr:
+  title: "LTR"
+  description: "For users who prefer stability over the newest features."
+  version: "Direct package link to be added"
+  url: "https://github.com/vjetten/openlisem/releases"
+  button: "Choose an LTR release"
+newest_features:
+  title: "Newest features release"
+  description: "The early-adopter release with the latest functionality."
+  version: "Version 7.5.2"
+  url: "https://github.com/vjetten/openlisem/releases/download/v7.5.2/openLisemSetup_7.5.2.exe"
+  button: "Download for Windows"

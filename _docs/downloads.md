@@ -6,31 +6,31 @@ permalink: /lisem/downloads/
 #### LISEM software
 
 The LISEM software (including the LISEM Hazard model) is a separate geo-spatial modelling tool developed by B. van den Bout.
-See the [github page](https://github.com/bastianvandenbout/LISEM) and the [LISEM docs](/lisem/) for more details.
+See the [github page](https://github.com/bastianvandenbout/LISEM) and the [LISEM docs]({{ "/lisem/" | relative_url }}) for more details.
 
 Version 0.2.3
 
-| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.3.zip/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.3-win64.exe/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.3-py3-none-any.whl/download) | ![LISEM](/assets/img/LISEM.png) |
+| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.3.zip/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.3-win64.exe/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.3-py3-none-any.whl/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
 
 Version 0.2.2
 
-| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.2.zip/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.2-win64.exe/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.2-py3-none-any.whl/download) | ![LISEM](/assets/img/LISEM.png) |
+| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.2.zip/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.2-win64.exe/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.2-py3-none-any.whl/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
 
 Version 0.2.1
 
-| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.1.zip/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.1-win64.exe/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.1-py3-none-any.whl/download) | ![LISEM](/assets/img/LISEM.png) |
+| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.2.1.zip/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.2.1-win64.exe/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.2.1-py3-none-any.whl/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
 
 Version 0.1.1
 
-| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.1.1.zip/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.1.1-win64.exe/download) | ![LISEM](/assets/img/LISEM.png) |
-| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.1.1-py3-none-any.whl/download) | ![LISEM](/assets/img/LISEM.png) |
+| [Windows-64x Portable zipped executable](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Portable/lisem_0.1.1.zip/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x installer](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Installer/LISEM-0.1.1-win64.exe/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
+| [Windows-64x Python Wheel](https://sourceforge.net/projects/lisem/files/LISEM%20%28beta%20release%20new%20software%29/Python%20Wheel/lisem-0.1.1-py3-none-any.whl/download) | <img class="download-icon" src="{{ "/assets/img/LISEM.png" | relative_url }}" alt="LISEM" /> |
 
 #### LISEM Hazard (legacy)
 
