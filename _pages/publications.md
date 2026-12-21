@@ -5,7 +5,9 @@ permalink: /docs/publications/
 
 Below you will find an overview of study sites in scientific literature that has used current or previous versions of the LISEM model.
 
-![Research Locations](/assets/img/map.png)
+<img class="img-responsive" src="{{ "/assets/img/publications-map.svg" | relative_url }}" alt="Equal Earth world map showing approximate OpenLISEM study locations based on publication location tags.">
+
+The current map uses rough representative coordinates derived from the location tags. Orange markers cluster publications at the same or nearby approximate locations, with numbers showing the publication count; they are not exact study sites. Blue markers will be used for detailed coordinates reported in articles.
 
 For more details, please see the list of literature below.
 For each entry, the study site location (country) is stated, together with the processes that were part of research.

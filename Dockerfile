@@ -13,6 +13,7 @@ RUN bundle install
 
 ADD . .
 ARG JEKYLL_BASEURL
+RUN ruby scripts/build_publications_map.rb
 RUN bundle exec jekyll build --baseurl $JEKYLL_BASEURL
 
 ####################################
