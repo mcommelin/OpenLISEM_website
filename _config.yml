@@ -77,12 +77,12 @@ defaults:
       type: "WebPage"
 
 - scope:
-    path: _showcases
-    type: showcases
+    path: _applications
+    type: applications
   values:
     search: true
-    layout: showcase
-    sectionid: showcases
+    layout: applications
+    sectionid: applications
     seo:
       type: "WebPage"
       
@@ -94,7 +94,7 @@ collections:
   pages:
     permalink: /:collection/:path/
     output: true
-  showcases:
+  applications:
     permalink: /:collection/:path/
     output: true
   posts:
