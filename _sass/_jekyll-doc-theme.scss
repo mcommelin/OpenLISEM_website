@@ -287,4 +287,13 @@ html {
   .navbar-form .has-feedback .form-control-feedback{
     top:10px
   }
-  
+  .publications-table {
+    font-size: 15px;
+
+    th:first-child,
+    td:first-child {
+      width: 1%;
+      white-space: nowrap;
+      padding-right: 15px;
+    }
+  }

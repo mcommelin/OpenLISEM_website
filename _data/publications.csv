@@ -54,7 +54,7 @@ year,authors,title,doi,journal,location,catchment_size,latitude,longitude,review
 2014,Lopez-Vicente M.; Quijano L.; Gaspar L.; Palazon L.; Navas A,Severe soil erosion during a 3-day exceptional rainfall event: combining modelling and field data for a fallow cereal field,10.1002/hyp.10370,Hydrological Processes,Spain,0.019,40.3,-3.7,needs_coordinates
 2013,Baartman J.E.M.; Temme A.J.A.M.; Veldkamp T.; Jetten V.G.; Schoorl J.M.,Exploring the role of rainfall variability and extreme events in long-term landscape development,10.1016/j.catena.2013.05.003,Catena,Spain,50,40.3,-3.7,needs_coordinates
 2013,,Linking events to landscape evolution-comparing two models,,,Spain,,40.3,-3.7,needs_data
-2013,Rahamati M.; Neyshbouri R.; Fard A.F.;,"Rainfall-runoff prediction using LISEM model in Lighvan watershed, North West of Iran",,,Iran,,32,54,needs_data
+2013,Rahamati M.; Neyshbouri R.; Fard A.F.,"Rainfall-runoff prediction using LISEM model in Lighvan watershed, North West of Iran",,,Iran,,32,54,needs_data
 2012,,Comparison of RUSLE and LISEM for the evaluation of spatial distribution of simulated sediment yield,,,South-Korea,,36.5,127.8,needs_data
 2012,Rahimy P.,"Effects of soil depth spatial variation on runoff simulation, using the Limburg Soil Erosion Model (LISEM), a case study in Faucon Catchment, France",10.17221/25/2011-SWR,Soil and Water Research,France,,46.6,2.5,needs_coordinates
 2012,Kværnø S.H.; Stolte J.,Effects of soil physical data sources on discharge and soil loss simulated by the LISEM model,10.1016/j.catena.2012.05.001,Catena,Norway,4.5,61.5,9,needs_coordinates

@@ -60,7 +60,7 @@ defaults:
     type: docs
   values:
     search: true
-    layout: docs
+    layout: lisem
     sectionid: lisem
     seo:
       type: "WebPage"
@@ -71,7 +71,7 @@ defaults:
     type: pages
   values:
     search: true
-    layout: docs2
+    layout: openlisem
     sectionid: pages
     seo:
       type: "WebPage"
