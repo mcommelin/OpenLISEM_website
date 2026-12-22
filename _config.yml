@@ -60,7 +60,7 @@ defaults:
     type: docs
   values:
     search: true
-    layout: docs
+    layout: lisem
     sectionid: lisem
     seo:
       type: "WebPage"
@@ -71,18 +71,18 @@ defaults:
     type: pages
   values:
     search: true
-    layout: docs2
+    layout: openlisem
     sectionid: pages
     seo:
       type: "WebPage"
 
 - scope:
-    path: _showcases
-    type: showcases
+    path: _applications
+    type: applications
   values:
     search: true
-    layout: showcase
-    sectionid: showcases
+    layout: applications
+    sectionid: applications
     seo:
       type: "WebPage"
       
@@ -94,7 +94,7 @@ collections:
   pages:
     permalink: /:collection/:path/
     output: true
-  showcases:
+  applications:
     permalink: /:collection/:path/
     output: true
   posts:

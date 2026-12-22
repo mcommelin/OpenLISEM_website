@@ -1,0 +1,16 @@
+<div class="application-panels">
+  {% for item in site.data.applications %}
+  <div class="application-panel">
+    {% if item.image %}
+    <img class="application-panel-image" src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}">
+    {% endif %}
+    <div class="application-panel-body">
+      <h4>{{ item.title }}</h4>
+      <p>{{ item.text }}</p>
+      {% if item.button_url %}
+      <a class="btn btn-default application-panel-button" href="{{ item.button_url | relative_url }}">{{ item.button_label | default: "View" }}</a>
+      {% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>

@@ -1,6 +1,7 @@
 ---
 title: Dominica
-permalink: /docs/showcase1/
+permalink: /lisem/dominica/
+redirect_from: /docs/showcase1/
 ---
 
 Using the OpenLISEM model, detailed multi-hazard simulations for the impact of hurricane Maria on Dominica were carried out.

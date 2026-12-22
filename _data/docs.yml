@@ -32,6 +32,11 @@
   - landslide
   - lisemcalibration
 
+- title: Showcases
+  docs:
+  - dominica
+  collapsible: true
+
 - title: Downloads
   docs:
   - downloads

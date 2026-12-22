@@ -2,7 +2,7 @@
 <p><big>LISEM</big></p>
 <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
   {% for section in site.data.docs %}
-    {% if section.docs.size == 1 %}
+    {% if section.docs.size == 1 and section.collapsible != true %}
       {% assign item = section.docs.first %}
       {% assign item_url = item | prepend:"/lisem/" | append:"/" %}
       {% assign p = site.docs | where:"url", item_url | first %}
